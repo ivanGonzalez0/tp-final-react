@@ -1,0 +1,79 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-image: url('../imagenes/FONDO1.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100%;
+    color: #fff;
+}
+
+header {
+    background-color: rgba(15, 15, 15, 0.6);
+    padding: 15px 40px; 
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3); 
+    z-index: 1000; 
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: flex-end;
+    padding: 0;
+    margin-right: 80px;
+    gap: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 23px;
+    font-weight: bold;
+    color: rgb(251, 255, 0);
+    padding: 10px;
+    
+}
+nav ul li a:hover,
+nav ul li a.active { 
+    background-color: rgb(255, 115, 0);
+    border-radius: 20px;
+    color: #333; 
+}
+.menu-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.menu-izquierda{
+  display: flex;
+  gap: 20px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.menu-izquierda {
+  margin-left: 40px;
+}
+
+.menu-izquierda li a{
+  text-decoration: none;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 23px;
+  font-weight: bold;
+  color: rgb(251, 255, 0);
+  padding: 10px;
+}
+
+.menu-izquierda li a:hover,
+.menu-izquierda li a.active {
+  background-color: rgb(255, 115, 0);
+  border-radius: 20px;
+  color: #333;
+}
+
+
+
