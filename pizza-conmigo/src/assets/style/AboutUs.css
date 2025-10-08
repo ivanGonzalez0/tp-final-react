@@ -1,46 +1,63 @@
 body {
-    
-    background-image: url('../imagenes/FONDO2.jpg');
-  
+  background-image: url('../imagenes/FONDO2.jpg');
+ 
 }
 
+/* Contenedor general */
 .texto {
-    
-    color: rgb(255, 255, 255);
-    border-radius: 8px;
-    overflow: hidden;
-    margin-bottom: 20px;
-    max-width: 800px; 
-    width: 100%; 
+  color: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  margin: 20px auto;
+  max-width: 800px;
+  width: 100%;
+  padding: 20px;
 }
 
+/*Alineación del contenido */
 .texto-grid {
-    display: grid;
-    grid-template-columns: 1fr; 
-    align-items: right;
-    padding: 30px; 
-    text-align: right; 
+  display: flex;
+  justify-content: flex-end; /* Empuja el contenido a la derecha */
+  text-align: right;
 }
 
+
+ Imagen oculta 
 .texto-image {
-    display: none; 
+  display: none;
 }
 
+/* Contenido del texto */
 .texto-contenido {
-    padding: 20px;
+  max-width: 600px;
+  padding: 20px;
 }
 
+/* Título */
 .texto-contenido h1 {
-    font-size: 80px;
-    margin-bottom: 15px;
+  font-size: 3.5rem;
+  margin-bottom: 15px;
 }
 
+/* Párrafo */
 .texto-contenido p {
-    line-height: 1.6;
-    font-size: 18px;
-    margin-bottom: 20px;
+  line-height: 1.6;
+  font-size: 1.1rem;
+  margin-bottom: 20px;
 }
 
+/* Responsive para pantallas chicas */
+@media (max-width: 768px) {
+  .texto-grid {
+    justify-content: center; /* Centra en móvil */
+    text-align: center;
+  }
 
+  .texto-contenido h1 {
+    font-size: 2rem;
+  }
 
-
+  .texto-contenido p {
+    font-size: 1rem;
+  }
+}

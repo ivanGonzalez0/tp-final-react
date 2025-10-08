@@ -1,4 +1,4 @@
-import React from 'react';
+
 import { Link } from 'react-router-dom';
 
 
@@ -17,6 +17,7 @@ function Header() {
                 <li><Link to="/home">Inicio</Link></li>
                 <li><Link to="/about-us">Quienes Somos</Link></li> 
                  <li><Link to="/pizzas">Pizzas</Link></li>
+                 <li><Link to="/personalizar-pizza">Personalizar</Link></li>
                 <li><Link to="/contact">Contacto</Link></li> 
             </ul>
         </nav>

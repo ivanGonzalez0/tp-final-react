@@ -5,9 +5,7 @@ function AboutUs() {
   return (
     <section className="texto">
             <div className="texto-grid">
-                <div className="texto-image">
-                    <img src="./imagenes/FONDO2.jpg" alt="Preparando una pizza"/>
-                </div>
+              
                 <div className="texto-contenido">
                     <h1>QUIENES SOMOS</h1>
                     <p>Impulsados por una profunda pasión por la auténtica pizza artesanal, iniciamos este viaje con el deseo de compartir
